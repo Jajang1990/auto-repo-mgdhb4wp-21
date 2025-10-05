@@ -1,0 +1,6 @@
+[package]
+name = "auto-repo-mgdhb4wp-21"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
